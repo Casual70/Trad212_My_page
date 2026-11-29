@@ -1,5 +1,12 @@
 [
   {
+    "type": "INTEREST_ON_FREE_CASH",
+    "amount": 0.03,
+    "currency": "EUR",
+    "reference": "01a2250a-75f7-744d-bef3-2df02a6f0f87",
+    "dateTime": "2026-11-29T02:02:52.273Z"
+  },
+  {
     "type": "WITHDRAW",
     "amount": -6.0,
     "currency": "EUR",

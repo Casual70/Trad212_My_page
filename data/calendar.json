@@ -5979,6 +5979,16 @@
     "predicted": true
   },
   {
+    "date": "2027-11-16",
+    "type": "ex_date",
+    "ticker": "PFE_US_EQ",
+    "name": "Pfizer",
+    "amount": 0.41,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-11-30"
+  },
+  {
     "date": "2027-11-21",
     "type": "payment_predicted",
     "ticker": "CION_US_EQ",
@@ -6002,6 +6012,15 @@
     "ticker": "ADMl_EQ",
     "name": "Admiral Group",
     "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-11-30",
+    "type": "payment_predicted",
+    "ticker": "PFE_US_EQ",
+    "name": "Pfizer",
+    "amount": 0.41,
     "currency": "EUR",
     "predicted": true
   }
