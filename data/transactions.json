@@ -1,5 +1,26 @@
 [
   {
+    "type": "LENDING_INTEREST",
+    "amount": 0.01,
+    "currency": "EUR",
+    "reference": "01a22af8-0f60-7239-8c02-e376e35372fb",
+    "dateTime": "2026-11-30T05:40:09.154Z"
+  },
+  {
+    "type": "WITHDRAW",
+    "amount": -37.29,
+    "currency": "EUR",
+    "reference": "01a22ab8-8161-7f69-84b7-6bf537dae2a4",
+    "dateTime": "2026-11-30T04:31:04.541Z"
+  },
+  {
+    "type": "INTEREST_ON_FREE_CASH",
+    "amount": 0.04,
+    "currency": "EUR",
+    "reference": "01a22a30-ff14-70b8-a8b2-85cb9c654b93",
+    "dateTime": "2026-11-30T02:03:03.822Z"
+  },
+  {
     "type": "INTEREST_ON_FREE_CASH",
     "amount": 0.03,
     "currency": "EUR",
