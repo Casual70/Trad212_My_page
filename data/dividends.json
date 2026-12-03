@@ -1,5 +1,22 @@
 [
   {
+    "ticker": "BAl_EQ",
+    "instrument": {
+      "ticker": "BAl_EQ",
+      "name": "BAE Systems",
+      "isin": "GB0002634946",
+      "currency": "GBX"
+    },
+    "reference": "32e68e69-f3bc-46b5-94dd-3992fe8facbd",
+    "quantity": 0.37067065,
+    "amount": 0.07,
+    "currency": "EUR",
+    "grossAmountPerShare": 15.0,
+    "amountInEuro": 0.07,
+    "paidOn": "2026-12-02T17:02:46.000+02:00",
+    "type": "DIVIDEND"
+  },
+  {
     "ticker": "MAIN_US_EQ",
     "instrument": {
       "ticker": "MAIN_US_EQ",
