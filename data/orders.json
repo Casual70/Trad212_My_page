@@ -1,6 +1,158 @@
 [
   {
     "order": {
+      "id": 61309651304,
+      "strategy": "VALUE",
+      "type": "MARKET",
+      "ticker": "WAVS_US_EQ",
+      "status": "FILLED",
+      "value": 1.77,
+      "filledValue": 1.77,
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "AUTOINVEST",
+      "side": "BUY",
+      "createdAt": "2026-12-03T02:07:35.000Z",
+      "instrument": {
+        "ticker": "WAVS_US_EQ",
+        "name": "Cycurion",
+        "isin": "US95758L4041",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61354479088,
+      "quantity": 0.95688854,
+      "price": 2.0,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-03T14:30:01.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 1.77,
+        "fxRate": 1.08122998,
+        "taxes": []
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61351744438,
+      "strategy": "VALUE",
+      "type": "MARKET",
+      "ticker": "G6P0d_EQ",
+      "status": "FILLED",
+      "value": 31.04,
+      "filledValue": 31.04,
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "ANDROID",
+      "side": "BUY",
+      "createdAt": "2026-12-03T13:14:11.000Z",
+      "instrument": {
+        "ticker": "G6P0d_EQ",
+        "name": "Going Public Media",
+        "isin": "DE000A40KXC8",
+        "currency": "EUR"
+      }
+    },
+    "fill": {
+      "id": 61351744450,
+      "quantity": 1.38916,
+      "price": 3.7,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-03T13:14:13.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 5.14,
+        "fxRate": 1,
+        "taxes": []
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61351744438,
+      "strategy": "VALUE",
+      "type": "MARKET",
+      "ticker": "G6P0d_EQ",
+      "status": "FILLED",
+      "value": 31.04,
+      "filledValue": 31.04,
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "ANDROID",
+      "side": "BUY",
+      "createdAt": "2026-12-03T13:14:11.000Z",
+      "instrument": {
+        "ticker": "G6P0d_EQ",
+        "name": "Going Public Media",
+        "isin": "DE000A40KXC8",
+        "currency": "EUR"
+      }
+    },
+    "fill": {
+      "id": 61314036709,
+      "quantity": 7.0,
+      "price": 3.7,
+      "type": "TRADE",
+      "tradingMethod": "TOTV",
+      "filledAt": "2026-12-03T13:14:13.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 25.9,
+        "fxRate": 1,
+        "taxes": []
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61351744087,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "NGl_EQ",
+      "quantity": -0.82578396,
+      "filledQuantity": -0.82578396,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "ANDROID",
+      "side": "SELL",
+      "createdAt": "2026-12-03T13:13:04.000Z",
+      "instrument": {
+        "ticker": "NGl_EQ",
+        "name": "National Grid",
+        "isin": "GB00BDR05C01",
+        "currency": "GBX"
+      }
+    },
+    "fill": {
+      "id": 61351744091,
+      "quantity": -0.82578396,
+      "price": 1275.5,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-03T13:13:05.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 12.61,
+        "realisedProfitLoss": 0.48,
+        "fxRate": 83.3956802,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.02,
+            "currency": "EUR",
+            "chargedAt": "2026-12-03T13:13:05.823Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
       "id": 61061857116,
       "strategy": "VALUE",
       "type": "MARKET",

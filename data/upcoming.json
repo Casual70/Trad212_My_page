@@ -2758,5 +2758,17 @@
     "amount_est": 0.41,
     "predicted": true,
     "source": "Storico"
+  },
+  {
+    "ticker": "HOp_EQ",
+    "name": "Thales",
+    "frequency": "Annuale",
+    "frequency_days": 365,
+    "last_paid": "2024-12-05",
+    "next_ex_date": "2027-11-21",
+    "next_payment_date": "2027-12-05",
+    "amount_est": 0.09,
+    "predicted": true,
+    "source": "Storico"
   }
 ]
