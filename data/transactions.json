@@ -1,5 +1,33 @@
 [
   {
+    "type": "DEPOSIT",
+    "amount": 0.35,
+    "currency": "EUR",
+    "reference": "01a24102-178e-7ca2-92c5-2af574c97dbd",
+    "dateTime": "2026-12-04T12:23:05.866Z"
+  },
+  {
+    "type": "WITHDRAW",
+    "amount": -36.7,
+    "currency": "EUR",
+    "reference": "01a240cb-1142-7cc5-a8b7-2fd80f22fc8c",
+    "dateTime": "2026-12-04T11:22:59.775Z"
+  },
+  {
+    "type": "WITHDRAW",
+    "amount": -35.0,
+    "currency": "EUR",
+    "reference": "01a240c9-91b0-78ab-9ac9-a6bb2006f961",
+    "dateTime": "2026-12-04T11:21:21.581Z"
+  },
+  {
+    "type": "WITHDRAW",
+    "amount": -101.83,
+    "currency": "EUR",
+    "reference": "01a240bf-a34e-70b3-8f4c-3fd86ac90794",
+    "dateTime": "2026-12-04T11:10:30.731Z"
+  },
+  {
     "type": "WITHDRAW",
     "amount": -4.99,
     "currency": "EUR",
