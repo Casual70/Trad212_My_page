@@ -2758,5 +2758,17 @@
     "amount_est": 0.09,
     "predicted": true,
     "source": "Storico"
+  },
+  {
+    "ticker": "WMT_US_EQ",
+    "name": "Walmart",
+    "frequency": "Trimestrale",
+    "frequency_days": 91,
+    "last_paid": "2026-09-08",
+    "next_ex_date": "2027-11-23",
+    "next_payment_date": "2027-12-07",
+    "amount_est": 0.03,
+    "predicted": true,
+    "source": "Storico"
   }
 ]
