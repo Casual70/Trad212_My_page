@@ -1,5 +1,12 @@
 [
   {
+    "type": "LENDING_INTEREST",
+    "amount": 0.01,
+    "currency": "EUR",
+    "reference": "01a24eff-c436-700e-8b6b-5f68a3a3c982",
+    "dateTime": "2026-12-07T05:35:01.168Z"
+  },
+  {
     "type": "DEPOSIT",
     "amount": 0.35,
     "currency": "EUR",
