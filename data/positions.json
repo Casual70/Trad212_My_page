@@ -1,69 +1,6 @@
 [
   {
     "instrument": {
-      "ticker": "WAVS_US_EQ",
-      "name": "Cycurion",
-      "isin": "US95758L4041",
-      "currency": "USD"
-    },
-    "createdAt": "2026-08-28T10:23:50.000+03:00",
-    "quantity": 3.48526794,
-    "quantityAvailableForTrading": 2.5283794,
-    "quantityInPies": 0.95688854,
-    "currentPrice": 1.59,
-    "averagePricePaid": 7.48866384,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 22.77,
-      "currentValue": 5.12,
-      "unrealizedProfitLoss": -17.65,
-      "fxImpact": 1.33
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "VALE_US_EQ",
-      "name": "Vale",
-      "isin": "US91912E1055",
-      "currency": "USD"
-    },
-    "createdAt": "2026-04-14T16:30:03.000+03:00",
-    "quantity": 0.57072127,
-    "quantityAvailableForTrading": 0,
-    "quantityInPies": 0,
-    "currentPrice": 10.2,
-    "averagePricePaid": 17.50416626,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 8.47,
-      "currentValue": 5.38,
-      "unrealizedProfitLoss": -3.09,
-      "fxImpact": 0.76
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "HLMAl_EQ",
-      "name": "Halma",
-      "isin": "GB0004052071",
-      "currency": "GBX"
-    },
-    "createdAt": "2026-04-14T10:00:46.000+03:00",
-    "quantity": 0.24412194,
-    "quantityAvailableForTrading": 0,
-    "quantityInPies": 0,
-    "currentPrice": 3632.0,
-    "averagePricePaid": 3990.79247035,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 11.26,
-      "currentValue": 10.64,
-      "unrealizedProfitLoss": -0.62,
-      "fxImpact": 0.43
-    }
-  },
-  {
-    "instrument": {
       "ticker": "RELl_EQ",
       "name": "RELX",
       "isin": "GB00B2B0DG97",
@@ -73,14 +10,14 @@
     "quantity": 16.7347763,
     "quantityAvailableForTrading": 16.7347763,
     "quantityInPies": 0,
-    "currentPrice": 3241.0,
+    "currentPrice": 3275.0,
     "averagePricePaid": 3507.08064141,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 675.7,
-      "currentValue": 650.75,
-      "unrealizedProfitLoss": -24.95,
-      "fxImpact": 28.48
+      "currentValue": 654.96,
+      "unrealizedProfitLoss": -20.74,
+      "fxImpact": 25.67
     }
   },
   {
@@ -94,14 +31,14 @@
     "quantity": 22.28326187,
     "quantityAvailableForTrading": 22.28326187,
     "quantityInPies": 0,
-    "currentPrice": 3.18,
+    "currentPrice": 3.04,
     "averagePricePaid": 6.84190676,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 132.48,
-      "currentValue": 65.43,
-      "unrealizedProfitLoss": -67.05,
-      "fxImpact": 8.29
+      "currentValue": 62.3,
+      "unrealizedProfitLoss": -70.18,
+      "fxImpact": 7.73
     }
   },
   {
@@ -115,14 +52,35 @@
     "quantity": 14.37594528,
     "quantityAvailableForTrading": 14.37594528,
     "quantityInPies": 0,
-    "currentPrice": 16.6,
+    "currentPrice": 16.23,
     "averagePricePaid": 18.08854965,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 260.04,
-      "currentValue": 238.64,
-      "unrealizedProfitLoss": -21.4,
+      "currentValue": 233.32,
+      "unrealizedProfitLoss": -26.72,
       "fxImpact": null
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "AGX_US_EQ",
+      "name": "Argan",
+      "isin": "US04010E1091",
+      "currency": "USD"
+    },
+    "createdAt": "2026-12-07T20:04:25.915+02:00",
+    "quantity": 0.89282921,
+    "quantityAvailableForTrading": 0.89282921,
+    "quantityInPies": 0,
+    "currentPrice": 297.4,
+    "averagePricePaid": 303.95510917,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 249.62,
+      "currentValue": 244.18,
+      "unrealizedProfitLoss": -5.44,
+      "fxImpact": -0.06
     }
   },
   {
@@ -136,13 +94,13 @@
     "quantity": 16.53873927,
     "quantityAvailableForTrading": 16.53873927,
     "quantityInPies": 0,
-    "currentPrice": 38.33,
+    "currentPrice": 37.7,
     "averagePricePaid": 46.92497943,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 776.08,
-      "currentValue": 633.93,
-      "unrealizedProfitLoss": -142.15,
+      "currentValue": 623.51,
+      "unrealizedProfitLoss": -152.57,
       "fxImpact": null
     }
   },
@@ -178,14 +136,14 @@
     "quantity": 1.49714449,
     "quantityAvailableForTrading": 1.49714449,
     "quantityInPies": 0,
-    "currentPrice": 64.3,
+    "currentPrice": 63.94,
     "averagePricePaid": 72.95221051,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 96.24,
-      "currentValue": 88.89,
-      "unrealizedProfitLoss": -7.35,
-      "fxImpact": 4.61
+      "currentValue": 88.03,
+      "unrealizedProfitLoss": -8.21,
+      "fxImpact": 4.2
     }
   },
   {
@@ -197,58 +155,16 @@
     },
     "createdAt": "2026-04-14T10:00:50.000+03:00",
     "quantity": 0.64434554,
-    "quantityAvailableForTrading": 0.64434554,
+    "quantityAvailableForTrading": 0,
     "quantityInPies": 0,
-    "currentPrice": 2007.0,
+    "currentPrice": 2003.0,
     "averagePricePaid": 2028.50787172,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 15.12,
-      "currentValue": 15.52,
-      "unrealizedProfitLoss": 0.4,
-      "fxImpact": 0.57
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "EVTd_EQ",
-      "name": "Evotec",
-      "isin": "DE0005664809",
-      "currency": "EUR"
-    },
-    "createdAt": "2026-07-15T10:00:10.000+03:00",
-    "quantity": 16.0,
-    "quantityAvailableForTrading": 0,
-    "quantityInPies": 0,
-    "currentPrice": 2.97,
-    "averagePricePaid": 3.69,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 59.04,
-      "currentValue": 47.52,
-      "unrealizedProfitLoss": -11.52,
-      "fxImpact": null
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "BAl_EQ",
-      "name": "BAE Systems",
-      "isin": "GB0002634946",
-      "currency": "GBX"
-    },
-    "createdAt": "2026-04-14T10:00:46.000+03:00",
-    "quantity": 0.37067065,
-    "quantityAvailableForTrading": 0,
-    "quantityInPies": 0,
-    "currentPrice": 2079.0,
-    "averagePricePaid": 2212.55715822,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 9.42,
-      "currentValue": 9.25,
-      "unrealizedProfitLoss": -0.17,
-      "fxImpact": 0.42
+      "currentValue": 15.42,
+      "unrealizedProfitLoss": 0.3,
+      "fxImpact": 0.5
     }
   },
   {
@@ -262,56 +178,14 @@
     "quantity": 1.00276247,
     "quantityAvailableForTrading": 1.00276247,
     "quantityInPies": 0,
-    "currentPrice": 58.48,
+    "currentPrice": 58.26,
     "averagePricePaid": 57.78038342,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 52.35,
-      "currentValue": 54.15,
-      "unrealizedProfitLoss": 1.8,
-      "fxImpact": 1.15
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "T_US_EQ",
-      "name": "AT&T",
-      "isin": "US00206R1023",
-      "currency": "USD"
-    },
-    "createdAt": "2026-04-14T16:30:12.000+03:00",
-    "quantity": 0.39698952,
-    "quantityAvailableForTrading": 0,
-    "quantityInPies": 0,
-    "currentPrice": 22.91,
-    "averagePricePaid": 25.16439225,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 8.47,
-      "currentValue": 8.4,
-      "unrealizedProfitLoss": -0.07,
-      "fxImpact": 0.76
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "WDFC_US_EQ",
-      "name": "WD-40",
-      "isin": "US9292361071",
-      "currency": "USD"
-    },
-    "createdAt": "2026-07-15T15:02:22.000+03:00",
-    "quantity": 1.14934964,
-    "quantityAvailableForTrading": 0.03544964,
-    "quantityInPies": 0,
-    "currentPrice": 230.0,
-    "averagePricePaid": 240.98846022,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 242.71,
-      "currentValue": 244.09,
-      "unrealizedProfitLoss": 1.38,
-      "fxImpact": 13.04
+      "currentValue": 53.72,
+      "unrealizedProfitLoss": 1.37,
+      "fxImpact": 0.93
     }
   }
 ]

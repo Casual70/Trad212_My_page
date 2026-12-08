@@ -1,6 +1,394 @@
 [
   {
     "order": {
+      "id": 61562207952,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "WAVS_US_EQ",
+      "quantity": -3.48526794,
+      "filledQuantity": -3.48526794,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": true,
+      "initiatedFrom": "WEB",
+      "side": "SELL",
+      "createdAt": "2026-12-07T18:09:32.000Z",
+      "instrument": {
+        "ticker": "WAVS_US_EQ",
+        "name": "Cycurion",
+        "isin": "US95758L4041",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61562208201,
+      "quantity": -3.48526794,
+      "price": 1.46,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T18:11:07.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 4.67,
+        "realisedProfitLoss": -18.09,
+        "fxRate": 1.08728444,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.01,
+            "currency": "EUR",
+            "chargedAt": "2026-12-07T18:11:07.605Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61562207348,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "WDFC_US_EQ",
+      "quantity": -0.03544964,
+      "filledQuantity": -0.03544964,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": true,
+      "initiatedFrom": "WEB",
+      "side": "SELL",
+      "createdAt": "2026-12-07T18:05:43.000Z",
+      "instrument": {
+        "ticker": "WDFC_US_EQ",
+        "name": "WD-40",
+        "isin": "US9292361071",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61562207400,
+      "quantity": -0.03544964,
+      "price": 235.43,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T18:06:05.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 7.67,
+        "realisedProfitLoss": 0.19,
+        "fxRate": 1.08670686,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.01,
+            "currency": "EUR",
+            "chargedAt": "2026-12-07T18:06:05.183Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61562207194,
+      "strategy": "VALUE",
+      "type": "MARKET",
+      "ticker": "AGX_US_EQ",
+      "status": "FILLED",
+      "value": 250.0,
+      "filledValue": 250.0,
+      "currency": "EUR",
+      "extendedHours": true,
+      "initiatedFrom": "WEB",
+      "side": "BUY",
+      "createdAt": "2026-12-07T18:04:03.000Z",
+      "instrument": {
+        "ticker": "AGX_US_EQ",
+        "name": "Argan",
+        "isin": "US04010E1091",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61562207211,
+      "quantity": 0.89282921,
+      "price": 303.96,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T18:04:25.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 250.0,
+        "fxRate": 1.08718999,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.38,
+            "currency": "EUR",
+            "chargedAt": "2026-12-07T18:04:25.971Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61451677853,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "T_US_EQ",
+      "quantity": -0.39698952,
+      "filledQuantity": -0.39698952,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-06T18:56:44.000Z",
+      "instrument": {
+        "ticker": "T_US_EQ",
+        "name": "AT&T",
+        "isin": "US00206R1023",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61558867557,
+      "quantity": -0.39698952,
+      "price": 23.27,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T14:30:47.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 8.49,
+        "realisedProfitLoss": 0.03,
+        "fxRate": 1.08681719,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.01,
+            "currency": "EUR",
+            "chargedAt": "2026-12-07T14:41:31.648Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61451677863,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "WDFC_US_EQ",
+      "quantity": -1.1139,
+      "filledQuantity": -1.1139,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": true,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-06T18:56:57.000Z",
+      "instrument": {
+        "ticker": "WDFC_US_EQ",
+        "name": "WD-40",
+        "isin": "US9292361071",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61558851252,
+      "quantity": -1.1139,
+      "price": 229.85,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T14:30:05.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 235.32,
+        "realisedProfitLoss": 0.45,
+        "fxRate": 1.08639162,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.35,
+            "currency": "EUR",
+            "chargedAt": "2026-12-07T14:36:20.969Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61451677859,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "VALE_US_EQ",
+      "quantity": -0.57072127,
+      "filledQuantity": -0.57072127,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-06T18:56:46.000Z",
+      "instrument": {
+        "ticker": "VALE_US_EQ",
+        "name": "Vale",
+        "isin": "US91912E1055",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61558851251,
+      "quantity": -0.57072127,
+      "price": 10.24,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T14:30:05.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 5.37,
+        "realisedProfitLoss": -3.09,
+        "fxRate": 1.08627988,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.01,
+            "currency": "EUR",
+            "chargedAt": "2026-12-07T14:36:20.942Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61451677857,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "HLMAl_EQ",
+      "quantity": -0.24412194,
+      "filledQuantity": -0.24412194,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-06T18:56:45.000Z",
+      "instrument": {
+        "ticker": "HLMAl_EQ",
+        "name": "Halma",
+        "isin": "GB0004052071",
+        "currency": "GBX"
+      }
+    },
+    "fill": {
+      "id": 61500118798,
+      "quantity": -0.24412194,
+      "price": 3608.0,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T08:00:32.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 10.55,
+        "realisedProfitLoss": -0.69,
+        "fxRate": 83.32941906,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.02,
+            "currency": "EUR",
+            "chargedAt": "2026-12-07T08:01:45.640Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61451677855,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "BAl_EQ",
+      "quantity": -0.37067065,
+      "filledQuantity": -0.37067065,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-06T18:56:45.000Z",
+      "instrument": {
+        "ticker": "BAl_EQ",
+        "name": "BAE Systems",
+        "isin": "GB0002634946",
+        "currency": "GBX"
+      }
+    },
+    "fill": {
+      "id": 61500119636,
+      "quantity": -0.37067065,
+      "price": 2066.0,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T08:00:33.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 9.18,
+        "realisedProfitLoss": -0.23,
+        "fxRate": 83.33031152,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.01,
+            "currency": "EUR",
+            "chargedAt": "2026-12-07T08:01:48.590Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61451677861,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "EVTd_EQ",
+      "quantity": -16.0,
+      "filledQuantity": -16.0,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-06T18:56:51.000Z",
+      "instrument": {
+        "ticker": "EVTd_EQ",
+        "name": "Evotec",
+        "isin": "DE0005664809",
+        "currency": "EUR"
+      }
+    },
+    "fill": {
+      "id": 61500101706,
+      "quantity": -16.0,
+      "price": 2.9,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-07T08:00:07.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 46.4,
+        "realisedProfitLoss": -12.64,
+        "fxRate": 1,
+        "taxes": []
+      }
+    }
+  },
+  {
+    "order": {
       "id": 61309651304,
       "strategy": "VALUE",
       "type": "MARKET",
