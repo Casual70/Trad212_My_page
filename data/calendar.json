@@ -1674,46 +1674,6 @@
     "predicted": false
   },
   {
-    "date": "2026-11-25",
-    "type": "ex_date",
-    "ticker": "VALE_US_EQ",
-    "name": "Vale",
-    "amount": 0.08,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-09"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "ex_date",
-    "ticker": "CVX_US_EQ",
-    "name": "Chevron",
-    "amount": 0.26,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-09"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "ex_date",
-    "ticker": "XOM_US_EQ",
-    "name": "ExxonMobil",
-    "amount": 0.21,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-09"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "ex_date",
-    "ticker": "AIRp_EQ",
-    "name": "Airbus",
-    "amount": 0.41,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-09"
-  },
-  {
     "date": "2026-11-29",
     "type": "ex_date",
     "ticker": "MAIN_US_EQ",
@@ -1791,42 +1751,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2026-12-21"
-  },
-  {
-    "date": "2026-12-09",
-    "type": "payment_predicted",
-    "ticker": "VALE_US_EQ",
-    "name": "Vale",
-    "amount": 0.08,
-    "currency": "EUR",
-    "predicted": true
-  },
-  {
-    "date": "2026-12-09",
-    "type": "payment_predicted",
-    "ticker": "CVX_US_EQ",
-    "name": "Chevron",
-    "amount": 0.26,
-    "currency": "EUR",
-    "predicted": true
-  },
-  {
-    "date": "2026-12-09",
-    "type": "payment_predicted",
-    "ticker": "XOM_US_EQ",
-    "name": "ExxonMobil",
-    "amount": 0.21,
-    "currency": "EUR",
-    "predicted": true
-  },
-  {
-    "date": "2026-12-09",
-    "type": "payment_predicted",
-    "ticker": "AIRp_EQ",
-    "name": "Airbus",
-    "amount": 0.41,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2026-12-09",

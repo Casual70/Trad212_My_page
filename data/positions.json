@@ -10,14 +10,14 @@
     "quantity": 16.7347763,
     "quantityAvailableForTrading": 16.7347763,
     "quantityInPies": 0,
-    "currentPrice": 3275.0,
+    "currentPrice": 3300.0,
     "averagePricePaid": 3507.08064141,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 675.7,
-      "currentValue": 654.96,
-      "unrealizedProfitLoss": -20.74,
-      "fxImpact": 25.67
+      "currentValue": 661.66,
+      "unrealizedProfitLoss": -14.04,
+      "fxImpact": 27.48
     }
   },
   {
@@ -28,17 +28,17 @@
       "currency": "USD"
     },
     "createdAt": "2026-08-17T23:15:12.000+03:00",
-    "quantity": 22.28326187,
-    "quantityAvailableForTrading": 22.28326187,
+    "quantity": 14.71326187,
+    "quantityAvailableForTrading": 14.71326187,
     "quantityInPies": 0,
-    "currentPrice": 3.04,
-    "averagePricePaid": 6.84190676,
+    "currentPrice": 2.96,
+    "averagePricePaid": 6.84212657,
     "walletImpact": {
       "currency": "EUR",
-      "totalCost": 132.48,
-      "currentValue": 62.3,
-      "unrealizedProfitLoss": -70.18,
-      "fxImpact": 7.73
+      "totalCost": 87.47,
+      "currentValue": 40.12,
+      "unrealizedProfitLoss": -47.35,
+      "fxImpact": 5.27
     }
   },
   {
@@ -49,16 +49,16 @@
       "currency": "EUR"
     },
     "createdAt": "2026-10-12T21:41:36.000+03:00",
-    "quantity": 14.37594528,
-    "quantityAvailableForTrading": 14.37594528,
+    "quantity": 17.42594528,
+    "quantityAvailableForTrading": 17.42594528,
     "quantityInPies": 0,
-    "currentPrice": 16.23,
-    "averagePricePaid": 18.08854965,
+    "currentPrice": 16.6,
+    "averagePricePaid": 17.82801421,
     "walletImpact": {
       "currency": "EUR",
-      "totalCost": 260.04,
-      "currentValue": 233.32,
-      "unrealizedProfitLoss": -26.72,
+      "totalCost": 310.67,
+      "currentValue": 289.27,
+      "unrealizedProfitLoss": -21.4,
       "fxImpact": null
     }
   },
@@ -73,14 +73,35 @@
     "quantity": 0.89282921,
     "quantityAvailableForTrading": 0.89282921,
     "quantityInPies": 0,
-    "currentPrice": 297.4,
+    "currentPrice": 297.65,
     "averagePricePaid": 303.95510917,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 249.62,
-      "currentValue": 244.18,
-      "unrealizedProfitLoss": -5.44,
-      "fxImpact": -0.06
+      "currentValue": 244.83,
+      "unrealizedProfitLoss": -4.79,
+      "fxImpact": 0.4
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "AMGN_US_EQ",
+      "name": "Amgen",
+      "isin": "US0311621009",
+      "currency": "USD"
+    },
+    "createdAt": "2026-12-08T21:52:38.207+02:00",
+    "quantity": 0.2072,
+    "quantityAvailableForTrading": 0.2072,
+    "quantityInPies": 0,
+    "currentPrice": 481.43,
+    "averagePricePaid": 482.33590734,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 91.99,
+      "currentValue": 91.9,
+      "unrealizedProfitLoss": -0.09,
+      "fxImpact": 0.08
     }
   },
   {
@@ -94,13 +115,13 @@
     "quantity": 16.53873927,
     "quantityAvailableForTrading": 16.53873927,
     "quantityInPies": 0,
-    "currentPrice": 37.7,
+    "currentPrice": 37.63,
     "averagePricePaid": 46.92497943,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 776.08,
-      "currentValue": 623.51,
-      "unrealizedProfitLoss": -152.57,
+      "currentValue": 622.35,
+      "unrealizedProfitLoss": -153.73,
       "fxImpact": null
     }
   },
@@ -136,35 +157,14 @@
     "quantity": 1.49714449,
     "quantityAvailableForTrading": 1.49714449,
     "quantityInPies": 0,
-    "currentPrice": 63.94,
+    "currentPrice": 62.21,
     "averagePricePaid": 72.95221051,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 96.24,
-      "currentValue": 88.03,
-      "unrealizedProfitLoss": -8.21,
-      "fxImpact": 4.2
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "GSKl_EQ",
-      "name": "GSK",
-      "isin": "GB00BN7SWP63",
-      "currency": "GBX"
-    },
-    "createdAt": "2026-04-14T10:00:50.000+03:00",
-    "quantity": 0.64434554,
-    "quantityAvailableForTrading": 0,
-    "quantityInPies": 0,
-    "currentPrice": 2003.0,
-    "averagePricePaid": 2028.50787172,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 15.12,
-      "currentValue": 15.42,
-      "unrealizedProfitLoss": 0.3,
-      "fxImpact": 0.5
+      "currentValue": 85.8,
+      "unrealizedProfitLoss": -10.44,
+      "fxImpact": 4.38
     }
   },
   {
@@ -178,14 +178,14 @@
     "quantity": 1.00276247,
     "quantityAvailableForTrading": 1.00276247,
     "quantityInPies": 0,
-    "currentPrice": 58.26,
+    "currentPrice": 56.56,
     "averagePricePaid": 57.78038342,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 52.35,
-      "currentValue": 53.72,
-      "unrealizedProfitLoss": 1.37,
-      "fxImpact": 0.93
+      "currentValue": 52.25,
+      "unrealizedProfitLoss": -0.1,
+      "fxImpact": 1.03
     }
   }
 ]

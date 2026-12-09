@@ -1,6 +1,196 @@
 [
   {
     "order": {
+      "id": 61606133019,
+      "strategy": "QUANTITY",
+      "type": "LIMIT",
+      "ticker": "PONY_US_EQ",
+      "quantity": -7.35,
+      "filledQuantity": 0,
+      "limitPrice": 3.14,
+      "status": "REJECTED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-08T19:43:12.000Z",
+      "instrument": {
+        "ticker": "PONY_US_EQ",
+        "name": "Pony AI",
+        "isin": "US7329081084",
+        "currency": "USD"
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61606133556,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "8JQd_EQ",
+      "quantity": 3.05,
+      "filledQuantity": 3.05,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "BUY",
+      "createdAt": "2026-12-08T19:49:30.000Z",
+      "instrument": {
+        "ticker": "8JQd_EQ",
+        "name": "Puuilo",
+        "isin": "FI4000507124",
+        "currency": "EUR"
+      }
+    },
+    "fill": {
+      "id": 61606142231,
+      "quantity": 3.05,
+      "price": 16.6,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-08T20:59:03.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 50.63,
+        "fxRate": 1,
+        "taxes": []
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61606134104,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "AMGN_US_EQ",
+      "quantity": 0.2072,
+      "filledQuantity": 0.2072,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "BUY",
+      "createdAt": "2026-12-08T19:52:37.000Z",
+      "instrument": {
+        "ticker": "AMGN_US_EQ",
+        "name": "Amgen",
+        "isin": "US0311621009",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61606134106,
+      "quantity": 0.2072,
+      "price": 482.34,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-08T19:52:38.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 92.13,
+        "fxRate": 1.08643165,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.14,
+            "currency": "EUR",
+            "chargedAt": "2026-12-08T19:52:38.263Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61606133021,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "PONY_US_EQ",
+      "quantity": -7.57,
+      "filledQuantity": -7.57,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-08T19:43:13.000Z",
+      "instrument": {
+        "ticker": "PONY_US_EQ",
+        "name": "Pony AI",
+        "isin": "US7329081084",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61606133033,
+      "quantity": -7.57,
+      "price": 2.94,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-08T19:43:29.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 20.45,
+        "realisedProfitLoss": -24.53,
+        "fxRate": 1.08670898,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.03,
+            "currency": "EUR",
+            "chargedAt": "2026-12-08T19:43:29.395Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61562207286,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "GSKl_EQ",
+      "quantity": -0.64434554,
+      "filledQuantity": -0.64434554,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "WEB",
+      "side": "SELL",
+      "createdAt": "2026-12-07T18:05:12.000Z",
+      "instrument": {
+        "ticker": "GSKl_EQ",
+        "name": "GSK",
+        "isin": "GB00BN7SWP63",
+        "currency": "GBX"
+      }
+    },
+    "fill": {
+      "id": 61565704951,
+      "quantity": -0.64434554,
+      "price": 1999.0,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-08T08:00:31.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 15.39,
+        "realisedProfitLoss": 0.29,
+        "fxRate": 83.58512228,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.02,
+            "currency": "EUR",
+            "chargedAt": "2026-12-08T08:00:36.894Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
       "id": 61562207952,
       "strategy": "QUANTITY",
       "type": "MARKET",
