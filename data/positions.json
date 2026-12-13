@@ -1,132 +1,6 @@
 [
   {
     "instrument": {
-      "ticker": "RELl_EQ",
-      "name": "RELX",
-      "isin": "GB00B2B0DG97",
-      "currency": "GBX"
-    },
-    "createdAt": "2025-08-04T18:18:31.000+03:00",
-    "quantity": 16.7347763,
-    "quantityAvailableForTrading": 16.7347763,
-    "quantityInPies": 0,
-    "currentPrice": 3255.0,
-    "averagePricePaid": 3507.08064141,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 675.7,
-      "currentValue": 652.28,
-      "unrealizedProfitLoss": -23.42,
-      "fxImpact": 27.1
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "PONY_US_EQ",
-      "name": "Pony AI",
-      "isin": "US7329081084",
-      "currency": "USD"
-    },
-    "createdAt": "2026-08-17T23:15:12.000+03:00",
-    "quantity": 14.71326187,
-    "quantityAvailableForTrading": 14.71326187,
-    "quantityInPies": 0,
-    "currentPrice": 3.06,
-    "averagePricePaid": 6.84212657,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 87.47,
-      "currentValue": 41.74,
-      "unrealizedProfitLoss": -45.73,
-      "fxImpact": 5.86
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "8JQd_EQ",
-      "name": "Puuilo",
-      "isin": "FI4000507124",
-      "currency": "EUR"
-    },
-    "createdAt": "2026-10-12T21:41:36.000+03:00",
-    "quantity": 17.42594528,
-    "quantityAvailableForTrading": 17.42594528,
-    "quantityInPies": 0,
-    "currentPrice": 17.66,
-    "averagePricePaid": 17.82801421,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 310.67,
-      "currentValue": 307.74,
-      "unrealizedProfitLoss": -2.93,
-      "fxImpact": null
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "AGX_US_EQ",
-      "name": "Argan",
-      "isin": "US04010E1091",
-      "currency": "USD"
-    },
-    "createdAt": "2026-12-07T20:04:25.915+02:00",
-    "quantity": 0.89282921,
-    "quantityAvailableForTrading": 0.89282921,
-    "quantityInPies": 0,
-    "currentPrice": 306.23,
-    "averagePricePaid": 303.95510917,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 249.62,
-      "currentValue": 253.47,
-      "unrealizedProfitLoss": 3.85,
-      "fxImpact": 1.97
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "AMGN_US_EQ",
-      "name": "Amgen",
-      "isin": "US0311621009",
-      "currency": "USD"
-    },
-    "createdAt": "2026-12-08T21:52:38.207+02:00",
-    "quantity": 0.2072,
-    "quantityAvailableForTrading": 0.2072,
-    "quantityInPies": 0,
-    "currentPrice": 472.9,
-    "averagePricePaid": 482.33590734,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 91.99,
-      "currentValue": 90.84,
-      "unrealizedProfitLoss": -1.15,
-      "fxImpact": 0.66
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "NOVCd_EQ",
-      "name": "Novo Nordisk",
-      "isin": "DK0062498333",
-      "currency": "EUR"
-    },
-    "createdAt": "2025-02-05T14:37:12.000+02:00",
-    "quantity": 16.53873927,
-    "quantityAvailableForTrading": 16.53873927,
-    "quantityInPies": 0,
-    "currentPrice": 38.29,
-    "averagePricePaid": 46.92497943,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 776.08,
-      "currentValue": 633.27,
-      "unrealizedProfitLoss": -142.81,
-      "fxImpact": null
-    }
-  },
-  {
-    "instrument": {
       "ticker": "G6P0d_EQ",
       "name": "Going Public Media",
       "isin": "DE000A40KXC8",
@@ -169,6 +43,48 @@
   },
   {
     "instrument": {
+      "ticker": "RELl_EQ",
+      "name": "RELX",
+      "isin": "GB00B2B0DG97",
+      "currency": "GBX"
+    },
+    "createdAt": "2025-08-04T18:18:31.000+03:00",
+    "quantity": 16.7347763,
+    "quantityAvailableForTrading": 16.7347763,
+    "quantityInPies": 0,
+    "currentPrice": 3255.0,
+    "averagePricePaid": 3507.08064141,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 675.7,
+      "currentValue": 652.28,
+      "unrealizedProfitLoss": -23.42,
+      "fxImpact": 27.1
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "PONY_US_EQ",
+      "name": "Pony AI",
+      "isin": "US7329081084",
+      "currency": "USD"
+    },
+    "createdAt": "2026-08-17T23:15:12.000+03:00",
+    "quantity": 14.71326187,
+    "quantityAvailableForTrading": 14.71326187,
+    "quantityInPies": 0,
+    "currentPrice": 3.06,
+    "averagePricePaid": 6.84212657,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 87.47,
+      "currentValue": 41.74,
+      "unrealizedProfitLoss": -45.73,
+      "fxImpact": 5.86
+    }
+  },
+  {
+    "instrument": {
       "ticker": "MAIN_US_EQ",
       "name": "Main Street Capital",
       "isin": "US56035L1044",
@@ -186,6 +102,90 @@
       "currentValue": 52.11,
       "unrealizedProfitLoss": -0.24,
       "fxImpact": 1.36
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "8JQd_EQ",
+      "name": "Puuilo",
+      "isin": "FI4000507124",
+      "currency": "EUR"
+    },
+    "createdAt": "2026-10-12T21:41:36.000+03:00",
+    "quantity": 17.42594528,
+    "quantityAvailableForTrading": 17.42594528,
+    "quantityInPies": 0,
+    "currentPrice": 17.66,
+    "averagePricePaid": 17.82801421,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 310.67,
+      "currentValue": 307.74,
+      "unrealizedProfitLoss": -2.93,
+      "fxImpact": null
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "AGX_US_EQ",
+      "name": "Argan",
+      "isin": "US04010E1091",
+      "currency": "USD"
+    },
+    "createdAt": "2026-12-07T20:04:25.000+02:00",
+    "quantity": 0.89282921,
+    "quantityAvailableForTrading": 0.89282921,
+    "quantityInPies": 0,
+    "currentPrice": 306.23,
+    "averagePricePaid": 303.95510917,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 249.62,
+      "currentValue": 253.47,
+      "unrealizedProfitLoss": 3.85,
+      "fxImpact": 1.97
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "AMGN_US_EQ",
+      "name": "Amgen",
+      "isin": "US0311621009",
+      "currency": "USD"
+    },
+    "createdAt": "2026-12-08T21:52:38.000+02:00",
+    "quantity": 0.2072,
+    "quantityAvailableForTrading": 0.2072,
+    "quantityInPies": 0,
+    "currentPrice": 472.9,
+    "averagePricePaid": 482.33590734,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 91.99,
+      "currentValue": 90.84,
+      "unrealizedProfitLoss": -1.15,
+      "fxImpact": 0.66
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "NOVCd_EQ",
+      "name": "Novo Nordisk",
+      "isin": "DK0062498333",
+      "currency": "EUR"
+    },
+    "createdAt": "2025-02-05T14:37:12.000+02:00",
+    "quantity": 16.53873927,
+    "quantityAvailableForTrading": 16.53873927,
+    "quantityInPies": 0,
+    "currentPrice": 38.29,
+    "averagePricePaid": 46.92497943,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 776.08,
+      "currentValue": 633.27,
+      "unrealizedProfitLoss": -142.81,
+      "fxImpact": null
     }
   }
 ]

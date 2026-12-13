@@ -1,17 +1,5 @@
 [
   {
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2026-11-29",
-    "next_payment_date": "2026-12-13",
-    "amount_est": 0.12,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "GOOGL_US_EQ",
     "name": "Alphabet (Class A)",
     "frequency": "Trimestrale",
@@ -2768,6 +2756,18 @@
     "next_ex_date": "2027-11-29",
     "next_payment_date": "2027-12-13",
     "amount_est": 0.15,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "G6P0d_EQ",
+    "name": "Going Public Media",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-07-22",
+    "next_ex_date": "2027-11-30",
+    "next_payment_date": "2027-12-14",
+    "amount_est": 6.58,
     "predicted": true,
     "source": "Storico"
   }
