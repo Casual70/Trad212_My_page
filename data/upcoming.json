@@ -1,17 +1,5 @@
 [
   {
-    "ticker": "GOOGL_US_EQ",
-    "name": "Alphabet (Class A)",
-    "frequency": "Trimestrale",
-    "frequency_days": 91,
-    "last_paid": "2025-06-16",
-    "next_ex_date": "2026-11-30",
-    "next_payment_date": "2026-12-14",
-    "amount_est": 0.15,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "PSEC_US_EQ",
     "name": "Prospect Capital",
     "frequency": "Mensile",
@@ -2768,6 +2756,18 @@
     "next_ex_date": "2027-11-30",
     "next_payment_date": "2027-12-14",
     "amount_est": 6.58,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "BWLP_US_EQ",
+    "name": "BW LPG",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-06-23",
+    "next_ex_date": "2027-12-01",
+    "next_payment_date": "2027-12-15",
+    "amount_est": 0.14,
     "predicted": true,
     "source": "Storico"
   }
