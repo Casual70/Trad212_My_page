@@ -1,6 +1,261 @@
 [
   {
     "order": {
+      "id": 61800280609,
+      "strategy": "QUANTITY",
+      "type": "LIMIT",
+      "ticker": "PONY_US_EQ",
+      "quantity": -4.84,
+      "filledQuantity": 0,
+      "limitPrice": 3.39,
+      "status": "REJECTED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-14T06:01:29.000Z",
+      "instrument": {
+        "ticker": "PONY_US_EQ",
+        "name": "Pony AI",
+        "isin": "US7329081084",
+        "currency": "USD"
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61909871212,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "AGX_US_EQ",
+      "quantity": -0.89282921,
+      "filledQuantity": -0.89282921,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-14T20:23:57.000Z",
+      "instrument": {
+        "ticker": "AGX_US_EQ",
+        "name": "Argan",
+        "isin": "US04010E1091",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61909871253,
+      "quantity": -0.89282921,
+      "price": 306.82,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-14T20:24:35.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 254.58,
+        "realisedProfitLoss": 5.34,
+        "fxRate": 1.07443464,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.38,
+            "currency": "EUR",
+            "chargedAt": "2026-12-14T20:24:35.524Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61909871223,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "CCJ_US_EQ",
+      "quantity": 1.54,
+      "filledQuantity": 1.54,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "BUY",
+      "createdAt": "2026-12-14T20:23:59.000Z",
+      "instrument": {
+        "ticker": "CCJ_US_EQ",
+        "name": "Cameco",
+        "isin": "CA13321L1085",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61909871225,
+      "quantity": 1.54,
+      "price": 64.32,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-14T20:23:59.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 92.34,
+        "fxRate": 1.07432537,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.14,
+            "currency": "EUR",
+            "chargedAt": "2026-12-14T20:23:59.563Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61909871214,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "AVGO_US_EQ",
+      "quantity": 0.425,
+      "filledQuantity": 0.425,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "BUY",
+      "createdAt": "2026-12-14T20:23:58.000Z",
+      "instrument": {
+        "ticker": "AVGO_US_EQ",
+        "name": "Broadcom",
+        "isin": "US11135F1012",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61909871218,
+      "quantity": 0.425,
+      "price": 351.56,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-14T20:23:59.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 139.29,
+        "fxRate": 1.07429536,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.21,
+            "currency": "EUR",
+            "chargedAt": "2026-12-14T20:23:59.071Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61800280607,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "PONY_US_EQ",
+      "quantity": -5.01,
+      "filledQuantity": -5.01,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-14T06:01:28.000Z",
+      "instrument": {
+        "ticker": "PONY_US_EQ",
+        "name": "Pony AI",
+        "isin": "US7329081084",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61902918782,
+      "quantity": -5.01,
+      "price": 3.17,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-14T14:30:00.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 14.74,
+        "realisedProfitLoss": -15.02,
+        "fxRate": 1.07599593,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.02,
+            "currency": "EUR",
+            "chargedAt": "2026-12-14T14:30:30.174Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61800280869,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "MVCe_EQ",
+      "quantity": 18.18,
+      "filledQuantity": 18.18,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "BUY",
+      "createdAt": "2026-12-14T06:16:05.000Z",
+      "instrument": {
+        "ticker": "MVCe_EQ",
+        "name": "Metrovacesa",
+        "isin": "ES0105122024",
+        "currency": "EUR"
+      }
+    },
+    "fill": {
+      "id": 61800286690,
+      "quantity": 18.18,
+      "price": 11.26,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-14T08:00:00.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 204.71,
+        "fxRate": 1,
+        "taxes": []
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 61800280706,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "AMGN_US_EQ",
+      "quantity": -0.2072,
+      "filledQuantity": 0,
+      "status": "CANCELLED",
+      "currency": "EUR",
+      "extendedHours": true,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-14T06:09:07.000Z",
+      "instrument": {
+        "ticker": "AMGN_US_EQ",
+        "name": "Amgen",
+        "isin": "US0311621009",
+        "currency": "USD"
+      }
+    }
+  },
+  {
+    "order": {
       "id": 61759551883,
       "strategy": "QUANTITY",
       "type": "LIMIT",
