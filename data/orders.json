@@ -1,6 +1,50 @@
 [
   {
     "order": {
+      "id": 61958861382,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "PONY_US_EQ",
+      "quantity": -9.70326187,
+      "filledQuantity": -9.70326187,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": true,
+      "initiatedFrom": "ANDROID",
+      "side": "SELL",
+      "createdAt": "2026-12-15T19:04:40.000Z",
+      "instrument": {
+        "ticker": "PONY_US_EQ",
+        "name": "Pony AI",
+        "isin": "US7329081084",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 61958861385,
+      "quantity": -9.70326187,
+      "price": 2.82,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-15T19:04:43.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 25.37,
+        "realisedProfitLoss": -32.28,
+        "fxRate": 1.07686731,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.04,
+            "currency": "EUR",
+            "chargedAt": "2026-12-15T19:04:44.001Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
       "id": 61800280609,
       "strategy": "QUANTITY",
       "type": "LIMIT",

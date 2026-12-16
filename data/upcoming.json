@@ -1,17 +1,5 @@
 [
   {
-    "ticker": "PSEC_US_EQ",
-    "name": "Prospect Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2025-10-22",
-    "next_ex_date": "2026-12-02",
-    "next_payment_date": "2026-12-16",
-    "amount_est": 0.17,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "HAFN_US_EQ",
     "name": "Hafnia",
     "frequency": "Trimestrale",
@@ -204,18 +192,6 @@
     "source": "Storico"
   },
   {
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2026-12-29",
-    "next_payment_date": "2027-01-12",
-    "amount_est": 0.12,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "KTFd_EQ",
     "name": "Mondelez International",
     "frequency": "Trimestrale",
@@ -224,6 +200,18 @@
     "next_ex_date": "2026-12-29",
     "next_payment_date": "2027-01-12",
     "amount_est": 0.11,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2026-12-31",
+    "next_payment_date": "2027-01-14",
+    "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
   },
@@ -400,9 +388,9 @@
     "name": "Main Street Capital",
     "frequency": "Mensile",
     "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-01-28",
-    "next_payment_date": "2027-02-11",
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-01-30",
+    "next_payment_date": "2027-02-13",
     "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
@@ -592,9 +580,9 @@
     "name": "Main Street Capital",
     "frequency": "Mensile",
     "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-02-27",
-    "next_payment_date": "2027-03-13",
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-03-01",
+    "next_payment_date": "2027-03-15",
     "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
@@ -792,18 +780,6 @@
     "source": "Storico"
   },
   {
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-03-29",
-    "next_payment_date": "2027-04-12",
-    "amount_est": 0.12,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "KTFd_EQ",
     "name": "Mondelez International",
     "frequency": "Trimestrale",
@@ -812,6 +788,18 @@
     "next_ex_date": "2027-03-30",
     "next_payment_date": "2027-04-13",
     "amount_est": 0.11,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-03-31",
+    "next_payment_date": "2027-04-14",
+    "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
   },
@@ -996,18 +984,6 @@
     "source": "Storico"
   },
   {
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-04-28",
-    "next_payment_date": "2027-05-12",
-    "amount_est": 0.12,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "HMSBd_EQ",
     "name": "H&M Hennes & Mauritz",
     "frequency": "Semestrale",
@@ -1016,6 +992,18 @@
     "next_ex_date": "2027-04-28",
     "next_payment_date": "2027-05-12",
     "amount_est": 1.16,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-04-30",
+    "next_payment_date": "2027-05-14",
+    "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
   },
@@ -1320,18 +1308,6 @@
     "source": "Storico"
   },
   {
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-05-28",
-    "next_payment_date": "2027-06-11",
-    "amount_est": 0.12,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "DPLMl_EQ",
     "name": "Diploma",
     "frequency": "Annuale",
@@ -1340,6 +1316,18 @@
     "next_ex_date": "2027-05-29",
     "next_payment_date": "2027-06-12",
     "amount_est": 0.02,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-05-30",
+    "next_payment_date": "2027-06-13",
+    "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
   },
@@ -1612,9 +1600,9 @@
     "name": "Main Street Capital",
     "frequency": "Mensile",
     "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-06-27",
-    "next_payment_date": "2027-07-11",
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-06-29",
+    "next_payment_date": "2027-07-13",
     "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
@@ -1828,9 +1816,9 @@
     "name": "Main Street Capital",
     "frequency": "Mensile",
     "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-07-27",
-    "next_payment_date": "2027-08-10",
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-07-29",
+    "next_payment_date": "2027-08-12",
     "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
@@ -2016,18 +2004,6 @@
     "source": "Storico"
   },
   {
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-08-26",
-    "next_payment_date": "2027-09-09",
-    "amount_est": 0.12,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "RELl_EQ",
     "name": "RELX",
     "frequency": "Semestrale",
@@ -2036,6 +2012,18 @@
     "next_ex_date": "2027-08-26",
     "next_payment_date": "2027-09-09",
     "amount_est": 4.68,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-08-28",
+    "next_payment_date": "2027-09-11",
+    "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
   },
@@ -2268,18 +2256,6 @@
     "source": "Storico"
   },
   {
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-09-25",
-    "next_payment_date": "2027-10-09",
-    "amount_est": 0.12,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "MPW_US_EQ",
     "name": "Medical Properties Trust",
     "frequency": "Annuale",
@@ -2288,6 +2264,18 @@
     "next_ex_date": "2027-09-26",
     "next_payment_date": "2027-10-10",
     "amount_est": 0.85,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-09-27",
+    "next_payment_date": "2027-10-11",
+    "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
   },
@@ -2512,9 +2500,9 @@
     "name": "Main Street Capital",
     "frequency": "Mensile",
     "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-10-25",
-    "next_payment_date": "2027-11-08",
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-10-27",
+    "next_payment_date": "2027-11-10",
     "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
@@ -2688,18 +2676,6 @@
     "source": "Storico"
   },
   {
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "frequency": "Mensile",
-    "frequency_days": 30,
-    "last_paid": "2026-11-13",
-    "next_ex_date": "2027-11-24",
-    "next_payment_date": "2027-12-08",
-    "amount_est": 0.12,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "CVX_US_EQ",
     "name": "Chevron",
     "frequency": "Trimestrale",
@@ -2720,6 +2696,18 @@
     "next_ex_date": "2027-11-24",
     "next_payment_date": "2027-12-08",
     "amount_est": 0.21,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "frequency": "Mensile",
+    "frequency_days": 30,
+    "last_paid": "2026-12-15",
+    "next_ex_date": "2027-11-26",
+    "next_payment_date": "2027-12-10",
+    "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
   },
@@ -2780,6 +2768,18 @@
     "next_ex_date": "2027-12-02",
     "next_payment_date": "2027-12-16",
     "amount_est": 1.49,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "HAFN_US_EQ",
+    "name": "Hafnia",
+    "frequency": "Trimestrale",
+    "frequency_days": 91,
+    "last_paid": "2026-09-18",
+    "next_ex_date": "2027-12-03",
+    "next_payment_date": "2027-12-17",
+    "amount_est": 0.42,
     "predicted": true,
     "source": "Storico"
   }
