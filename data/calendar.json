@@ -1683,16 +1683,6 @@
     "predicted": false
   },
   {
-    "date": "2026-12-05",
-    "type": "ex_date",
-    "ticker": "G6P0d_EQ",
-    "name": "Going Public Media",
-    "amount": 6.58,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-19"
-  },
-  {
     "date": "2026-12-06",
     "type": "ex_date",
     "ticker": "BWLP_US_EQ",
@@ -1800,15 +1790,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-01-01"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "payment_predicted",
-    "ticker": "G6P0d_EQ",
-    "name": "Going Public Media",
-    "amount": 6.58,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2026-12-20",

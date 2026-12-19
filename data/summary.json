@@ -1,16 +1,16 @@
 {
   "id": 5278448,
   "currency": "EUR",
-  "totalValue": 2825.75,
+  "totalValue": 2765.52,
   "cash": {
-    "availableToTrade": 330.42,
+    "availableToTrade": 322.58,
     "reservedForOrders": 0,
     "inPies": 0
   },
   "investments": {
-    "currentValue": 2366.59,
-    "totalCost": 2601.38,
-    "realizedProfitLoss": 413.87,
-    "unrealizedProfitLoss": -234.79
+    "currentValue": 2379.15,
+    "totalCost": 2609.24,
+    "realizedProfitLoss": 414.15,
+    "unrealizedProfitLoss": -230.09
   }
 }

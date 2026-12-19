@@ -1,6 +1,93 @@
 [
   {
     "order": {
+      "id": 62108235654,
+      "strategy": "VALUE",
+      "type": "MARKET",
+      "ticker": "PBR/A_US_EQ",
+      "status": "FILLED",
+      "value": 100.0,
+      "filledValue": 100.0,
+      "currency": "EUR",
+      "extendedHours": true,
+      "initiatedFrom": "ANDROID",
+      "side": "BUY",
+      "createdAt": "2026-12-18T20:08:06.000Z",
+      "instrument": {
+        "ticker": "PBR/A_US_EQ",
+        "name": "Petroleo Brasileiro (Preferred)",
+        "isin": "US71654V1017",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 62108235658,
+      "quantity": 7.41931328,
+      "price": 14.38,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-18T20:08:06.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 100.0,
+        "fxRate": 1.06849999,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.15,
+            "currency": "EUR",
+            "chargedAt": "2026-12-18T20:08:06.513Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 62108212773,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "AMGN_US_EQ",
+      "quantity": -0.2072,
+      "filledQuantity": -0.2072,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": true,
+      "initiatedFrom": "ANDROID",
+      "side": "SELL",
+      "createdAt": "2026-12-18T17:39:49.000Z",
+      "instrument": {
+        "ticker": "AMGN_US_EQ",
+        "name": "Amgen",
+        "isin": "US0311621009",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 62108212775,
+      "quantity": -0.2072,
+      "price": 475.72,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-18T17:39:50.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 92.13,
+        "realisedProfitLoss": 0.28,
+        "fxRate": 1.06826903,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.14,
+            "currency": "EUR",
+            "chargedAt": "2026-12-18T17:39:50.159Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
       "id": 61958861382,
       "strategy": "QUANTITY",
       "type": "MARKET",
