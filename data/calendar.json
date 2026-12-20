@@ -1683,16 +1683,6 @@
     "predicted": false
   },
   {
-    "date": "2026-12-06",
-    "type": "ex_date",
-    "ticker": "BWLP_US_EQ",
-    "name": "BW LPG",
-    "amount": 0.14,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-20"
-  },
-  {
     "date": "2026-12-07",
     "type": "ex_date",
     "ticker": "8JQd_EQ",
@@ -1790,15 +1780,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-01-01"
-  },
-  {
-    "date": "2026-12-20",
-    "type": "payment_predicted",
-    "ticker": "BWLP_US_EQ",
-    "name": "BW LPG",
-    "amount": 0.14,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2026-12-21",
@@ -5981,6 +5962,26 @@
     "predicted": true
   },
   {
+    "date": "2027-12-07",
+    "type": "ex_date",
+    "ticker": "CION_US_EQ",
+    "name": "CION Investment",
+    "amount": 0.58,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-12-21"
+  },
+  {
+    "date": "2027-12-07",
+    "type": "ex_date",
+    "ticker": "GAIN_US_EQ",
+    "name": "Gladstone Investment",
+    "amount": 0.32,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-12-21"
+  },
+  {
     "date": "2027-12-08",
     "type": "payment_predicted",
     "ticker": "CVX_US_EQ",
@@ -6058,6 +6059,24 @@
     "ticker": "HAFN_US_EQ",
     "name": "Hafnia",
     "amount": 0.42,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-12-21",
+    "type": "payment_predicted",
+    "ticker": "CION_US_EQ",
+    "name": "CION Investment",
+    "amount": 0.58,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-12-21",
+    "type": "payment_predicted",
+    "ticker": "GAIN_US_EQ",
+    "name": "Gladstone Investment",
+    "amount": 0.32,
     "currency": "EUR",
     "predicted": true
   }

@@ -48,7 +48,7 @@
       "isin": "ES0105122024",
       "currency": "EUR"
     },
-    "createdAt": "2026-12-14T10:00:00.280+02:00",
+    "createdAt": "2026-12-14T10:00:00.000+02:00",
     "quantity": 18.18,
     "quantityAvailableForTrading": 18.18,
     "quantityInPies": 0,
@@ -90,7 +90,7 @@
       "isin": "CA13321L1085",
       "currency": "USD"
     },
-    "createdAt": "2026-12-14T22:23:59.509+02:00",
+    "createdAt": "2026-12-14T22:23:59.000+02:00",
     "quantity": 1.54,
     "quantityAvailableForTrading": 1.54,
     "quantityInPies": 0,
@@ -153,7 +153,7 @@
       "isin": "US11135F1012",
       "currency": "USD"
     },
-    "createdAt": "2026-12-14T22:23:59.017+02:00",
+    "createdAt": "2026-12-14T22:23:59.000+02:00",
     "quantity": 0.425,
     "quantityAvailableForTrading": 0.425,
     "quantityInPies": 0,
@@ -174,7 +174,7 @@
       "isin": "US71654V1017",
       "currency": "USD"
     },
-    "createdAt": "2026-12-18T22:08:06.458+02:00",
+    "createdAt": "2026-12-18T22:08:06.000+02:00",
     "quantity": 7.41931328,
     "quantityAvailableForTrading": 7.41931328,
     "quantityInPies": 0,

@@ -1,9 +1,9 @@
 {
   "id": 5278448,
   "currency": "EUR",
-  "totalValue": 2765.52,
+  "totalValue": 2765.55,
   "cash": {
-    "availableToTrade": 322.58,
+    "availableToTrade": 322.61,
     "reservedForOrders": 0,
     "inPies": 0
   },
