@@ -1,6 +1,50 @@
 [
   {
     "order": {
+      "id": 62264908885,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "AVGO_US_EQ",
+      "quantity": -0.2125,
+      "filledQuantity": -0.2125,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-21T18:53:49.000Z",
+      "instrument": {
+        "ticker": "AVGO_US_EQ",
+        "name": "Broadcom",
+        "isin": "US11135F1012",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 62264908887,
+      "quantity": -0.2125,
+      "price": 395.8,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-21T18:53:49.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 78.48,
+        "realisedProfitLoss": 9.06,
+        "fxRate": 1.07006997,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.12,
+            "currency": "EUR",
+            "chargedAt": "2026-12-21T18:53:49.797Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
       "id": 62108235654,
       "strategy": "VALUE",
       "type": "MARKET",
