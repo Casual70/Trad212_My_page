@@ -1683,16 +1683,6 @@
     "predicted": false
   },
   {
-    "date": "2026-12-09",
-    "type": "ex_date",
-    "ticker": "TRMD_US_EQ",
-    "name": "TORM",
-    "amount": 4.36,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-23"
-  },
-  {
     "date": "2026-12-11",
     "type": "ex_date",
     "ticker": "LMT_US_EQ",
@@ -1780,15 +1770,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-01-05"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "payment_predicted",
-    "ticker": "TRMD_US_EQ",
-    "name": "TORM",
-    "amount": 4.36,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2026-12-24",
@@ -6000,6 +5981,16 @@
     "predicted": true
   },
   {
+    "date": "2027-12-10",
+    "type": "ex_date",
+    "ticker": "LMT_US_EQ",
+    "name": "Lockheed Martin",
+    "amount": 0.06,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-12-24"
+  },
+  {
     "date": "2027-12-11",
     "type": "payment_predicted",
     "ticker": "PSEC_US_EQ",
@@ -6077,6 +6068,15 @@
     "ticker": "TRMD_US_EQ",
     "name": "TORM",
     "amount": 4.36,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-12-24",
+    "type": "payment_predicted",
+    "ticker": "LMT_US_EQ",
+    "name": "Lockheed Martin",
+    "amount": 0.06,
     "currency": "EUR",
     "predicted": true
   }

@@ -1,17 +1,5 @@
 [
   {
-    "ticker": "TRMD_US_EQ",
-    "name": "TORM",
-    "frequency": "Trimestrale",
-    "frequency_days": 91,
-    "last_paid": "2026-03-25",
-    "next_ex_date": "2026-12-09",
-    "next_payment_date": "2026-12-23",
-    "amount_est": 4.36,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "LMT_US_EQ",
     "name": "Lockheed Martin",
     "frequency": "Trimestrale",
@@ -2768,6 +2756,18 @@
     "next_ex_date": "2027-12-08",
     "next_payment_date": "2027-12-22",
     "amount_est": 4.36,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
+    "ticker": "LMT_US_EQ",
+    "name": "Lockheed Martin",
+    "frequency": "Trimestrale",
+    "frequency_days": 91,
+    "last_paid": "2026-09-25",
+    "next_ex_date": "2027-12-10",
+    "next_payment_date": "2027-12-24",
+    "amount_est": 0.06,
     "predicted": true,
     "source": "Storico"
   }
