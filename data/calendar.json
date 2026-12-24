@@ -1772,6 +1772,15 @@
     "payment_date": "2027-01-05"
   },
   {
+    "date": "2026-12-23",
+    "type": "payment",
+    "ticker": "MVCe_EQ",
+    "name": "Metrovacesa",
+    "amount": 18.18,
+    "currency": "EUR",
+    "predicted": false
+  },
+  {
     "date": "2026-12-24",
     "type": "ex_date",
     "ticker": "GSKl_EQ",
@@ -5972,6 +5981,16 @@
     "payment_date": "2027-12-22"
   },
   {
+    "date": "2027-12-09",
+    "type": "ex_date",
+    "ticker": "MVCe_EQ",
+    "name": "Metrovacesa",
+    "amount": 18.18,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-12-23"
+  },
+  {
     "date": "2027-12-10",
     "type": "payment_predicted",
     "ticker": "MAIN_US_EQ",
@@ -6068,6 +6087,15 @@
     "ticker": "TRMD_US_EQ",
     "name": "TORM",
     "amount": 4.36,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-12-23",
+    "type": "payment_predicted",
+    "ticker": "MVCe_EQ",
+    "name": "Metrovacesa",
+    "amount": 18.18,
     "currency": "EUR",
     "predicted": true
   },

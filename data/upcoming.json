@@ -2760,6 +2760,18 @@
     "source": "Storico"
   },
   {
+    "ticker": "MVCe_EQ",
+    "name": "Metrovacesa",
+    "frequency": "Annuale",
+    "frequency_days": 365,
+    "last_paid": "2026-12-23",
+    "next_ex_date": "2027-12-09",
+    "next_payment_date": "2027-12-23",
+    "amount_est": 18.18,
+    "predicted": true,
+    "source": "Storico"
+  },
+  {
     "ticker": "LMT_US_EQ",
     "name": "Lockheed Martin",
     "frequency": "Trimestrale",

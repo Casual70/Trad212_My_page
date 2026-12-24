@@ -1,5 +1,22 @@
 [
   {
+    "ticker": "MVCe_EQ",
+    "instrument": {
+      "ticker": "MVCe_EQ",
+      "name": "Metrovacesa",
+      "isin": "ES0105122024",
+      "currency": "EUR"
+    },
+    "reference": "b79c824d-fb67-4927-8e59-1a7304e259db",
+    "quantity": 18.18,
+    "amount": 18.18,
+    "currency": "EUR",
+    "grossAmountPerShare": 1.0,
+    "amountInEuro": 18.18,
+    "paidOn": "2026-12-23T17:15:58.000+02:00",
+    "type": "TAX_EXEMPTED"
+  },
+  {
     "ticker": "MAIN_US_EQ",
     "instrument": {
       "ticker": "MAIN_US_EQ",
