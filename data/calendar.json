@@ -1683,26 +1683,6 @@
     "predicted": false
   },
   {
-    "date": "2026-12-12",
-    "type": "ex_date",
-    "ticker": "CION_US_EQ",
-    "name": "CION Investment",
-    "amount": 0.58,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-26"
-  },
-  {
-    "date": "2026-12-12",
-    "type": "ex_date",
-    "ticker": "GAIN_US_EQ",
-    "name": "Gladstone Investment",
-    "amount": 0.32,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-26"
-  },
-  {
     "date": "2026-12-15",
     "type": "payment",
     "ticker": "MAIN_US_EQ",
@@ -1799,24 +1779,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-01-08"
-  },
-  {
-    "date": "2026-12-26",
-    "type": "payment_predicted",
-    "ticker": "CION_US_EQ",
-    "name": "CION Investment",
-    "amount": 0.58,
-    "currency": "EUR",
-    "predicted": true
-  },
-  {
-    "date": "2026-12-26",
-    "type": "payment_predicted",
-    "ticker": "GAIN_US_EQ",
-    "name": "Gladstone Investment",
-    "amount": 0.32,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2026-12-29",
@@ -6009,6 +5971,16 @@
     "predicted": true
   },
   {
+    "date": "2027-12-13",
+    "type": "ex_date",
+    "ticker": "ADMl_EQ",
+    "name": "Admiral Group",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-12-27"
+  },
+  {
     "date": "2027-12-14",
     "type": "payment_predicted",
     "ticker": "G6P0d_EQ",
@@ -6086,6 +6058,15 @@
     "ticker": "LMT_US_EQ",
     "name": "Lockheed Martin",
     "amount": 0.06,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-12-27",
+    "type": "payment_predicted",
+    "ticker": "ADMl_EQ",
+    "name": "Admiral Group",
+    "amount": 0.12,
     "currency": "EUR",
     "predicted": true
   }
