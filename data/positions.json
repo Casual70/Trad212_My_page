@@ -113,7 +113,7 @@
     },
     "createdAt": "2025-01-10T16:30:01.000+02:00",
     "quantity": 1.00276247,
-    "quantityAvailableForTrading": 1.00276247,
+    "quantityAvailableForTrading": 0,
     "quantityInPies": 0,
     "currentPrice": 59.56,
     "averagePricePaid": 57.78038342,
@@ -148,27 +148,6 @@
   },
   {
     "instrument": {
-      "ticker": "PBR/A_US_EQ",
-      "name": "Petroleo Brasileiro (Preferred)",
-      "isin": "US71654V1017",
-      "currency": "USD"
-    },
-    "createdAt": "2026-12-18T22:08:06.000+02:00",
-    "quantity": 7.41931328,
-    "quantityAvailableForTrading": 7.41931328,
-    "quantityInPies": 0,
-    "currentPrice": 14.57,
-    "averagePricePaid": 14.38003707,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 99.85,
-      "currentValue": 100.87,
-      "unrealizedProfitLoss": 1.02,
-      "fxImpact": -0.3
-    }
-  },
-  {
-    "instrument": {
       "ticker": "AVGO_US_EQ",
       "name": "Broadcom",
       "isin": "US11135F1012",
@@ -186,6 +165,27 @@
       "currentValue": 79.0,
       "unrealizedProfitLoss": 9.46,
       "fxImpact": 0.17
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "PBR/A_US_EQ",
+      "name": "Petroleo Brasileiro (Preferred)",
+      "isin": "US71654V1017",
+      "currency": "USD"
+    },
+    "createdAt": "2026-12-18T22:08:06.000+02:00",
+    "quantity": 7.41931328,
+    "quantityAvailableForTrading": 7.41931328,
+    "quantityInPies": 0,
+    "currentPrice": 14.57,
+    "averagePricePaid": 14.38003707,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 99.85,
+      "currentValue": 100.87,
+      "unrealizedProfitLoss": 1.02,
+      "fxImpact": -0.3
     }
   },
   {
