@@ -2758,5 +2758,17 @@
     "amount_est": 0.12,
     "predicted": true,
     "source": "Storico"
+  },
+  {
+    "ticker": "IMBl_EQ",
+    "name": "Imperial Brands",
+    "frequency": "Trimestrale",
+    "frequency_days": 91,
+    "last_paid": "2026-09-30",
+    "next_ex_date": "2027-12-15",
+    "next_payment_date": "2027-12-29",
+    "amount_est": 0.12,
+    "predicted": true,
+    "source": "Storico"
   }
 ]
