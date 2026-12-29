@@ -31,14 +31,14 @@
     "quantity": 1.49714449,
     "quantityAvailableForTrading": 1.49714449,
     "quantityInPies": 0,
-    "currentPrice": 61.54,
+    "currentPrice": 60.7,
     "averagePricePaid": 72.95221051,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 96.24,
-      "currentValue": 86.18,
-      "unrealizedProfitLoss": -10.06,
-      "fxImpact": 5.92
+      "currentValue": 85.2,
+      "unrealizedProfitLoss": -11.04,
+      "fxImpact": 6.16
     }
   },
   {
@@ -52,13 +52,34 @@
     "quantity": 18.18,
     "quantityAvailableForTrading": 18.18,
     "quantityInPies": 0,
-    "currentPrice": 10.52,
+    "currentPrice": 10.44,
     "averagePricePaid": 11.26017602,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 204.71,
-      "currentValue": 191.25,
-      "unrealizedProfitLoss": -13.46,
+      "currentValue": 189.8,
+      "unrealizedProfitLoss": -14.91,
+      "fxImpact": null
+    }
+  },
+  {
+    "instrument": {
+      "ticker": "FERe_EQ",
+      "name": "Ferrovial",
+      "isin": "NL0015001FS8",
+      "currency": "EUR"
+    },
+    "createdAt": "2026-12-28T10:00:05.300+02:00",
+    "quantity": 2.63,
+    "quantityAvailableForTrading": 2.63,
+    "quantityInPies": 0,
+    "currentPrice": 58.6,
+    "averagePricePaid": 57.69961977,
+    "walletImpact": {
+      "currency": "EUR",
+      "totalCost": 151.75,
+      "currentValue": 154.12,
+      "unrealizedProfitLoss": 2.37,
       "fxImpact": null
     }
   },
@@ -78,9 +99,9 @@
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 675.7,
-      "currentValue": 666.21,
-      "unrealizedProfitLoss": -9.49,
-      "fxImpact": 25.52
+      "currentValue": 667.76,
+      "unrealizedProfitLoss": -7.94,
+      "fxImpact": 27.15
     }
   },
   {
@@ -94,35 +115,14 @@
     "quantity": 1.54,
     "quantityAvailableForTrading": 1.54,
     "quantityInPies": 0,
-    "currentPrice": 67.15,
+    "currentPrice": 67.21,
     "averagePricePaid": 64.31818182,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 92.2,
-      "currentValue": 96.73,
-      "unrealizedProfitLoss": 4.53,
-      "fxImpact": 0.45
-    }
-  },
-  {
-    "instrument": {
-      "ticker": "MAIN_US_EQ",
-      "name": "Main Street Capital",
-      "isin": "US56035L1044",
-      "currency": "USD"
-    },
-    "createdAt": "2025-01-10T16:30:01.000+02:00",
-    "quantity": 1.00276247,
-    "quantityAvailableForTrading": 0,
-    "quantityInPies": 0,
-    "currentPrice": 59.76,
-    "averagePricePaid": 57.78038342,
-    "walletImpact": {
-      "currency": "EUR",
-      "totalCost": 52.35,
-      "currentValue": 56.05,
-      "unrealizedProfitLoss": 3.7,
-      "fxImpact": 1.84
+      "currentValue": 97.04,
+      "unrealizedProfitLoss": 4.84,
+      "fxImpact": 0.66
     }
   },
   {
@@ -136,13 +136,13 @@
     "quantity": 17.42594528,
     "quantityAvailableForTrading": 17.42594528,
     "quantityInPies": 0,
-    "currentPrice": 17.06,
+    "currentPrice": 16.82,
     "averagePricePaid": 17.82801421,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 310.67,
-      "currentValue": 297.29,
-      "unrealizedProfitLoss": -13.38,
+      "currentValue": 293.1,
+      "unrealizedProfitLoss": -17.57,
       "fxImpact": null
     }
   },
@@ -157,14 +157,14 @@
     "quantity": 0.2125,
     "quantityAvailableForTrading": 0.2125,
     "quantityInPies": 0,
-    "currentPrice": 393.55,
+    "currentPrice": 405.14,
     "averagePricePaid": 351.52941176,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 69.54,
-      "currentValue": 78.22,
-      "unrealizedProfitLoss": 8.68,
-      "fxImpact": 0.33
+      "currentValue": 80.72,
+      "unrealizedProfitLoss": 11.18,
+      "fxImpact": 0.5
     }
   },
   {
@@ -178,14 +178,14 @@
     "quantity": 7.41931328,
     "quantityAvailableForTrading": 7.41931328,
     "quantityInPies": 0,
-    "currentPrice": 14.56,
+    "currentPrice": 14.68,
     "averagePricePaid": 14.38003707,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 99.85,
-      "currentValue": 101.04,
-      "unrealizedProfitLoss": 1.19,
-      "fxImpact": -0.06
+      "currentValue": 102.11,
+      "unrealizedProfitLoss": 2.26,
+      "fxImpact": 0.17
     }
   },
   {
@@ -199,13 +199,13 @@
     "quantity": 16.53873927,
     "quantityAvailableForTrading": 16.53873927,
     "quantityInPies": 0,
-    "currentPrice": 36.635,
+    "currentPrice": 37.85,
     "averagePricePaid": 46.92497943,
     "walletImpact": {
       "currency": "EUR",
       "totalCost": 776.08,
-      "currentValue": 605.9,
-      "unrealizedProfitLoss": -170.18,
+      "currentValue": 625.99,
+      "unrealizedProfitLoss": -150.09,
       "fxImpact": null
     }
   }

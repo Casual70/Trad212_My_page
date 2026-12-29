@@ -1781,6 +1781,15 @@
     "payment_date": "2027-01-08"
   },
   {
+    "date": "2026-12-28",
+    "type": "payment",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.24,
+    "currency": "EUR",
+    "predicted": false
+  },
+  {
     "date": "2026-12-29",
     "type": "ex_date",
     "ticker": "KTFd_EQ",
@@ -1807,16 +1816,6 @@
     "amount": 0.14,
     "currency": "EUR",
     "predicted": true
-  },
-  {
-    "date": "2026-12-31",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-01-14"
   },
   {
     "date": "2027-01-01",
@@ -1942,13 +1941,14 @@
     "predicted": true
   },
   {
-    "date": "2027-01-14",
-    "type": "payment_predicted",
+    "date": "2027-01-13",
+    "type": "ex_date",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true
+    "predicted": true,
+    "payment_date": "2027-01-27"
   },
   {
     "date": "2027-01-14",
@@ -2085,6 +2085,15 @@
     "predicted": true
   },
   {
+    "date": "2027-01-27",
+    "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
     "date": "2027-01-28",
     "type": "payment_predicted",
     "ticker": "MO_US_EQ",
@@ -2119,16 +2128,6 @@
     "amount": 0.19,
     "currency": "EUR",
     "predicted": true
-  },
-  {
-    "date": "2027-01-30",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-02-13"
   },
   {
     "date": "2027-01-31",
@@ -2237,13 +2236,14 @@
     "payment_date": "2027-02-24"
   },
   {
-    "date": "2027-02-13",
-    "type": "payment_predicted",
+    "date": "2027-02-12",
+    "type": "ex_date",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true
+    "predicted": true,
+    "payment_date": "2027-02-26"
   },
   {
     "date": "2027-02-14",
@@ -2389,14 +2389,13 @@
     "payment_date": "2027-03-11"
   },
   {
-    "date": "2027-03-01",
-    "type": "ex_date",
+    "date": "2027-02-26",
+    "type": "payment_predicted",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-03-15"
+    "predicted": true
   },
   {
     "date": "2027-03-01",
@@ -2571,13 +2570,14 @@
     "payment_date": "2027-03-26"
   },
   {
-    "date": "2027-03-15",
-    "type": "payment_predicted",
+    "date": "2027-03-14",
+    "type": "ex_date",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true
+    "predicted": true,
+    "payment_date": "2027-03-28"
   },
   {
     "date": "2027-03-15",
@@ -2730,6 +2730,15 @@
     "predicted": true
   },
   {
+    "date": "2027-03-28",
+    "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
     "date": "2027-03-30",
     "type": "ex_date",
     "ticker": "KTFd_EQ",
@@ -2747,16 +2756,6 @@
     "amount": 0.12,
     "currency": "EUR",
     "predicted": true
-  },
-  {
-    "date": "2027-03-31",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-04-14"
   },
   {
     "date": "2027-04-01",
@@ -2883,13 +2882,14 @@
     "predicted": true
   },
   {
-    "date": "2027-04-14",
-    "type": "payment_predicted",
+    "date": "2027-04-13",
+    "type": "ex_date",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true
+    "predicted": true,
+    "payment_date": "2027-04-27"
   },
   {
     "date": "2027-04-15",
@@ -3035,6 +3035,15 @@
     "predicted": true
   },
   {
+    "date": "2027-04-27",
+    "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
     "date": "2027-04-28",
     "type": "ex_date",
     "ticker": "HMSBd_EQ",
@@ -3079,16 +3088,6 @@
     "amount": 0.19,
     "currency": "EUR",
     "predicted": true
-  },
-  {
-    "date": "2027-04-30",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-05-14"
   },
   {
     "date": "2027-05-01",
@@ -3228,21 +3227,22 @@
   {
     "date": "2027-05-13",
     "type": "ex_date",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-05-27"
+  },
+  {
+    "date": "2027-05-13",
+    "type": "ex_date",
     "ticker": "ATAC_US_EQ",
     "name": "Blue Owl Capital",
     "amount": 0.19,
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-05-27"
-  },
-  {
-    "date": "2027-05-14",
-    "type": "payment_predicted",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2027-05-14",
@@ -3478,6 +3478,15 @@
   {
     "date": "2027-05-27",
     "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-05-27",
+    "type": "payment_predicted",
     "ticker": "ATAC_US_EQ",
     "name": "Blue Owl Capital",
     "amount": 0.19,
@@ -3520,16 +3529,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-06-12"
-  },
-  {
-    "date": "2027-05-30",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-06-13"
   },
   {
     "date": "2027-05-31",
@@ -3761,6 +3760,16 @@
   {
     "date": "2027-06-12",
     "type": "ex_date",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-06-26"
+  },
+  {
+    "date": "2027-06-12",
+    "type": "ex_date",
     "ticker": "HSBAl_EQ",
     "name": "HSBC",
     "amount": 0.05,
@@ -3777,15 +3786,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-06-26"
-  },
-  {
-    "date": "2027-06-13",
-    "type": "payment_predicted",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2027-06-14",
@@ -3979,6 +3979,15 @@
   {
     "date": "2027-06-26",
     "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-06-26",
+    "type": "payment_predicted",
     "ticker": "HSBAl_EQ",
     "name": "HSBC",
     "amount": 0.05,
@@ -3993,16 +4002,6 @@
     "amount": 0.09,
     "currency": "EUR",
     "predicted": true
-  },
-  {
-    "date": "2027-06-29",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-07-13"
   },
   {
     "date": "2027-06-29",
@@ -4176,13 +4175,14 @@
     "payment_date": "2027-07-24"
   },
   {
-    "date": "2027-07-13",
-    "type": "payment_predicted",
+    "date": "2027-07-12",
+    "type": "ex_date",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true
+    "predicted": true,
+    "payment_date": "2027-07-26"
   },
   {
     "date": "2027-07-13",
@@ -4346,6 +4346,15 @@
     "predicted": true
   },
   {
+    "date": "2027-07-26",
+    "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
     "date": "2027-07-29",
     "type": "payment_predicted",
     "ticker": "MO_US_EQ",
@@ -4353,16 +4362,6 @@
     "amount": 0.49,
     "currency": "EUR",
     "predicted": true
-  },
-  {
-    "date": "2027-07-29",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-08-12"
   },
   {
     "date": "2027-07-30",
@@ -4508,13 +4507,14 @@
     "payment_date": "2027-08-23"
   },
   {
-    "date": "2027-08-12",
-    "type": "payment_predicted",
+    "date": "2027-08-11",
+    "type": "ex_date",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true
+    "predicted": true,
+    "payment_date": "2027-08-25"
   },
   {
     "date": "2027-08-13",
@@ -4640,6 +4640,15 @@
   },
   {
     "date": "2027-08-25",
+    "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-08-25",
     "type": "ex_date",
     "ticker": "CVX_US_EQ",
     "name": "Chevron",
@@ -4667,16 +4676,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-09-09"
-  },
-  {
-    "date": "2027-08-28",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-09-11"
   },
   {
     "date": "2027-08-29",
@@ -4853,6 +4852,16 @@
   {
     "date": "2027-09-10",
     "type": "ex_date",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-09-24"
+  },
+  {
+    "date": "2027-09-10",
+    "type": "ex_date",
     "ticker": "LMT_US_EQ",
     "name": "Lockheed Martin",
     "amount": 0.06,
@@ -4869,15 +4878,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-09-24"
-  },
-  {
-    "date": "2027-09-11",
-    "type": "payment_predicted",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2027-09-11",
@@ -5042,6 +5042,15 @@
   {
     "date": "2027-09-24",
     "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-09-24",
+    "type": "payment_predicted",
     "ticker": "LMT_US_EQ",
     "name": "Lockheed Martin",
     "amount": 0.06,
@@ -5075,16 +5084,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-10-10"
-  },
-  {
-    "date": "2027-09-27",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-10-11"
   },
   {
     "date": "2027-09-28",
@@ -5230,13 +5229,14 @@
     "predicted": true
   },
   {
-    "date": "2027-10-11",
-    "type": "payment_predicted",
+    "date": "2027-10-10",
+    "type": "ex_date",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true
+    "predicted": true,
+    "payment_date": "2027-10-24"
   },
   {
     "date": "2027-10-12",
@@ -5411,14 +5411,13 @@
     "predicted": true
   },
   {
-    "date": "2027-10-27",
-    "type": "ex_date",
+    "date": "2027-10-24",
+    "type": "payment_predicted",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-11-10"
+    "predicted": true
   },
   {
     "date": "2027-10-27",
@@ -5581,13 +5580,14 @@
     "payment_date": "2027-11-21"
   },
   {
-    "date": "2027-11-10",
-    "type": "payment_predicted",
+    "date": "2027-11-09",
+    "type": "ex_date",
     "ticker": "MAIN_US_EQ",
     "name": "Main Street Capital",
     "amount": 0.12,
     "currency": "EUR",
-    "predicted": true
+    "predicted": true,
+    "payment_date": "2027-11-23"
   },
   {
     "date": "2027-11-10",
@@ -5714,6 +5714,15 @@
   },
   {
     "date": "2027-11-23",
+    "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-11-23",
     "type": "ex_date",
     "ticker": "WMT_US_EQ",
     "name": "Walmart",
@@ -5741,16 +5750,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-12-08"
-  },
-  {
-    "date": "2027-11-26",
-    "type": "ex_date",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2027-12-10"
   },
   {
     "date": "2027-11-27",
@@ -5926,21 +5925,22 @@
   {
     "date": "2027-12-09",
     "type": "ex_date",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-12-23"
+  },
+  {
+    "date": "2027-12-09",
+    "type": "ex_date",
     "ticker": "MVCe_EQ",
     "name": "Metrovacesa",
     "amount": 18.18,
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-12-23"
-  },
-  {
-    "date": "2027-12-10",
-    "type": "payment_predicted",
-    "ticker": "MAIN_US_EQ",
-    "name": "Main Street Capital",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2027-12-10",
@@ -6050,6 +6050,15 @@
     "ticker": "TRMD_US_EQ",
     "name": "TORM",
     "amount": 4.36,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-12-23",
+    "type": "payment_predicted",
+    "ticker": "MAIN_US_EQ",
+    "name": "Main Street Capital",
+    "amount": 0.12,
     "currency": "EUR",
     "predicted": true
   },

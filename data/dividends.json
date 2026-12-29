@@ -1,5 +1,22 @@
 [
   {
+    "ticker": "MAIN_US_EQ",
+    "instrument": {
+      "ticker": "MAIN_US_EQ",
+      "name": "Main Street Capital",
+      "isin": "US56035L1044",
+      "currency": "USD"
+    },
+    "reference": "f76d75e6-6a43-4656-9781-b105bec602fe",
+    "quantity": 1.00276247,
+    "amount": 0.24,
+    "currency": "EUR",
+    "grossAmountPerShare": 0.3,
+    "amountInEuro": 0.24,
+    "paidOn": "2026-12-28T17:15:48.000+02:00",
+    "type": "DIVIDEND_MANUFACTURED_PAYMENT"
+  },
+  {
     "ticker": "MVCe_EQ",
     "instrument": {
       "ticker": "MVCe_EQ",

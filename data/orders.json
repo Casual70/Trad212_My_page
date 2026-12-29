@@ -1,6 +1,86 @@
 [
   {
     "order": {
+      "id": 62500010401,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "MAIN_US_EQ",
+      "quantity": -1.00276247,
+      "filledQuantity": -1.00276247,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "SELL",
+      "createdAt": "2026-12-26T17:42:04.000Z",
+      "instrument": {
+        "ticker": "MAIN_US_EQ",
+        "name": "Main Street Capital",
+        "isin": "US56035L1044",
+        "currency": "USD"
+      }
+    },
+    "fill": {
+      "id": 62605173473,
+      "quantity": -1.00276247,
+      "price": 59.56,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-28T14:30:04.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 55.88,
+        "realisedProfitLoss": 3.61,
+        "fxRate": 1.06727184,
+        "taxes": [
+          {
+            "name": "CURRENCY_CONVERSION_FEE",
+            "quantity": -0.08,
+            "currency": "EUR",
+            "chargedAt": "2026-12-28T14:39:30.670Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "order": {
+      "id": 62500010680,
+      "strategy": "QUANTITY",
+      "type": "MARKET",
+      "ticker": "FERe_EQ",
+      "quantity": 2.63,
+      "filledQuantity": 2.63,
+      "status": "FILLED",
+      "currency": "EUR",
+      "extendedHours": false,
+      "initiatedFrom": "API",
+      "side": "BUY",
+      "createdAt": "2026-12-26T18:07:13.000Z",
+      "instrument": {
+        "ticker": "FERe_EQ",
+        "name": "Ferrovial",
+        "isin": "NL0015001FS8",
+        "currency": "EUR"
+      }
+    },
+    "fill": {
+      "id": 62550753529,
+      "quantity": 2.63,
+      "price": 57.7,
+      "type": "TRADE",
+      "tradingMethod": "OTC",
+      "filledAt": "2026-12-28T08:00:05.000Z",
+      "walletImpact": {
+        "currency": "EUR",
+        "netValue": 151.75,
+        "fxRate": 1,
+        "taxes": []
+      }
+    }
+  },
+  {
+    "order": {
       "id": 62264908885,
       "strategy": "QUANTITY",
       "type": "MARKET",
