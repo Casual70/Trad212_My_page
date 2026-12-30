@@ -1692,16 +1692,6 @@
     "predicted": false
   },
   {
-    "date": "2026-12-16",
-    "type": "ex_date",
-    "ticker": "IMBl_EQ",
-    "name": "Imperial Brands",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-30"
-  },
-  {
     "date": "2026-12-17",
     "type": "ex_date",
     "ticker": "IRDM_US_EQ",
@@ -1798,15 +1788,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-01-12"
-  },
-  {
-    "date": "2026-12-30",
-    "type": "payment_predicted",
-    "ticker": "IMBl_EQ",
-    "name": "Imperial Brands",
-    "amount": 0.12,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2026-12-31",
@@ -6027,6 +6008,26 @@
     "predicted": true
   },
   {
+    "date": "2027-12-17",
+    "type": "ex_date",
+    "ticker": "NKE_US_EQ",
+    "name": "Nike",
+    "amount": 0.38,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-12-31"
+  },
+  {
+    "date": "2027-12-17",
+    "type": "ex_date",
+    "ticker": "IRDM_US_EQ",
+    "name": "Iridium Communications",
+    "amount": 0.14,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2027-12-31"
+  },
+  {
     "date": "2027-12-21",
     "type": "payment_predicted",
     "ticker": "CION_US_EQ",
@@ -6095,6 +6096,24 @@
     "ticker": "IMBl_EQ",
     "name": "Imperial Brands",
     "amount": 0.12,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-12-31",
+    "type": "payment_predicted",
+    "ticker": "NKE_US_EQ",
+    "name": "Nike",
+    "amount": 0.38,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2027-12-31",
+    "type": "payment_predicted",
+    "ticker": "IRDM_US_EQ",
+    "name": "Iridium Communications",
+    "amount": 0.14,
     "currency": "EUR",
     "predicted": true
   }
