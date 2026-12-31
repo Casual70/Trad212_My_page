@@ -1,17 +1,5 @@
 [
   {
-    "ticker": "IRDM_US_EQ",
-    "name": "Iridium Communications",
-    "frequency": "Annuale",
-    "frequency_days": 365,
-    "last_paid": "2024-12-31",
-    "next_ex_date": "2026-12-17",
-    "next_payment_date": "2026-12-31",
-    "amount_est": 0.14,
-    "predicted": true,
-    "source": "Storico"
-  },
-  {
     "ticker": "ADMl_EQ",
     "name": "Admiral Group",
     "frequency": "Mensile",

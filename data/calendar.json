@@ -1692,16 +1692,6 @@
     "predicted": false
   },
   {
-    "date": "2026-12-17",
-    "type": "ex_date",
-    "ticker": "IRDM_US_EQ",
-    "name": "Iridium Communications",
-    "amount": 0.14,
-    "currency": "EUR",
-    "predicted": true,
-    "payment_date": "2026-12-31"
-  },
-  {
     "date": "2026-12-18",
     "type": "ex_date",
     "ticker": "ADMl_EQ",
@@ -1788,15 +1778,6 @@
     "currency": "EUR",
     "predicted": true,
     "payment_date": "2027-01-12"
-  },
-  {
-    "date": "2026-12-31",
-    "type": "payment_predicted",
-    "ticker": "IRDM_US_EQ",
-    "name": "Iridium Communications",
-    "amount": 0.14,
-    "currency": "EUR",
-    "predicted": true
   },
   {
     "date": "2027-01-01",
