@@ -1,6 +1,27 @@
 [
   {
     "type": "INTEREST_ON_FREE_CASH",
+    "amount": 0.01,
+    "currency": "EUR",
+    "reference": "01a2d422-73fd-7116-baf4-1b80e8932b9c",
+    "dateTime": "2027-01-02T02:02:37.431Z"
+  },
+  {
+    "type": "WITHDRAW",
+    "amount": -52.74,
+    "currency": "EUR",
+    "reference": "01a2d0de-f55a-79dc-809e-76fc13382a64",
+    "dateTime": "2027-01-01T10:50:02.455Z"
+  },
+  {
+    "type": "WITHDRAW",
+    "amount": -12.24,
+    "currency": "EUR",
+    "reference": "01a2d0d7-aeb8-7943-87a0-32ce9990bc0a",
+    "dateTime": "2027-01-01T10:42:05.620Z"
+  },
+  {
+    "type": "INTEREST_ON_FREE_CASH",
     "amount": 0.03,
     "currency": "EUR",
     "reference": "01a2cefb-fee9-706e-b8d2-9505ac3efb6e",

@@ -5999,6 +5999,26 @@
     "payment_date": "2027-12-31"
   },
   {
+    "date": "2027-12-20",
+    "type": "ex_date",
+    "ticker": "VALE_US_EQ",
+    "name": "Vale",
+    "amount": 0.08,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2028-01-03"
+  },
+  {
+    "date": "2027-12-20",
+    "type": "ex_date",
+    "ticker": "AIRp_EQ",
+    "name": "Airbus",
+    "amount": 0.41,
+    "currency": "EUR",
+    "predicted": true,
+    "payment_date": "2028-01-03"
+  },
+  {
     "date": "2027-12-21",
     "type": "payment_predicted",
     "ticker": "CION_US_EQ",
@@ -6094,6 +6114,24 @@
     "ticker": "IRDM_US_EQ",
     "name": "Iridium Communications",
     "amount": 0.14,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2028-01-03",
+    "type": "payment_predicted",
+    "ticker": "VALE_US_EQ",
+    "name": "Vale",
+    "amount": 0.08,
+    "currency": "EUR",
+    "predicted": true
+  },
+  {
+    "date": "2028-01-03",
+    "type": "payment_predicted",
+    "ticker": "AIRp_EQ",
+    "name": "Airbus",
+    "amount": 0.41,
     "currency": "EUR",
     "predicted": true
   }

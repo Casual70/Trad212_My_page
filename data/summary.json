@@ -3,8 +3,8 @@
   "currency": "EUR",
   "totalValue": 2675.26,
   "cash": {
-    "availableToTrade": 224.35,
-    "reservedForOrders": 0,
+    "availableToTrade": 25.43,
+    "reservedForOrders": 198.92,
     "inPies": 0
   },
   "investments": {
